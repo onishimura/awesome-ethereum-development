@@ -62,7 +62,7 @@
 - [Slang](https://github.com/NomicFoundation/slang) - Nomic Foundation's independent Solidity compiler toolkit; full compiler reached alpha on November 3, 2026 as the hardhat-slang Hardhat 3 plugin.
 - [Solar](https://github.com/paradigmxyz/solar) - Paradigm's Rust Solidity compiler with a fast frontend, linter, and language server that ships in Foundry; v0.3.0 (November 2, 2026) adds experimental EVM code generation, not for production.
 - [Solhint](https://github.com/protofire/solhint) - Linter for Solidity with security and style rules.
-- [Solidity](https://github.com/argotorg/solidity) - Compiler and language for Ethereum smart contracts (v0.8.39, November 19, 2026; fixes a medium-severity recursive storage struct copy bug, likely the last 0.8.x release).
+- [Solidity](https://github.com/argotorg/solidity) - Compiler and language for Ethereum smart contracts (v0.8.39, November 19, 2026, is the last planned 0.8.x release; [v0.9.0-pre.1](https://github.com/argotorg/solidity/releases/tag/v0.9.0-pre.1), November 26, 2026, previews the first breaking release since 0.8.0, removing ABI coder v1, virtual modifiers, and pre-Constantinople EVM targets).
 - [Sourcify](https://github.com/argotorg/sourcify) - Open-source contract verification and metadata service (server 4.3.0, November 3, 2026, security release).
 - [Vyper](https://github.com/vyperlang/vyper) - Pythonic smart contract language and compiler.
 
@@ -93,7 +93,7 @@
 - [ERC-4337](https://ercs.ethereum.org/ERCS/erc-4337) - Account abstraction standard enabling smart contract wallets.
 - [Forkcast](https://forkcast.org) - Tool for tracking and analyzing Ethereum network upgrades.
 - [Fusaka/PeerDAS](https://ethereum.org/roadmap/fusaka/) - Peer data availability sampling ([EIP-7594](https://eips.ethereum.org/EIPS/eip-7594)) for L2 scaling (December 2025).
-- [Glamsterdam](https://ethereum.org/roadmap/glamsterdam/) - ePBS ([EIP-7732](https://eips.ethereum.org/EIPS/eip-7732)) and block-level access lists ([EIP-7928](https://eips.ethereum.org/EIPS/eip-7928)); live on Sepolia since October 6, 2026 (after the ChainSecurity and Dedaub impact assessments, core devs on ACDE #249 on November 19, 2026 tentatively pencilled the Hoodi fork for the week of December 14 with the spec unchanged, pending a go/no-go call; no mainnet date set).
+- [Glamsterdam](https://ethereum.org/roadmap/glamsterdam/) - ePBS ([EIP-7732](https://eips.ethereum.org/EIPS/eip-7732)) and block-level access lists ([EIP-7928](https://eips.ethereum.org/EIPS/eip-7928)); live on Sepolia since October 6, 2026; after the ChainSecurity and Dedaub impact assessments, core devs on ACDC #192 (November 26, 2026) kept the spec unchanged and [scheduled Hoodi](https://github.com/eth-clients/hoodi/pull/35) for December 15, 2026 at 19:12 UTC (epoch 143616); no mainnet date set.
 - [Pectra/EIP-7702](https://ethereum.org/roadmap/pectra/) - EOA account code delegation ([EIP-7702](https://eips.ethereum.org/EIPS/eip-7702)) (May 2025).
 - [Shapella](https://blog.ethereum.org/2023/03/28/shapella-mainnet-announcement) - Staking withdrawals enabled (April 2023).
 - [The Merge](https://ethereum.org/roadmap/merge/) - Transition from PoW to PoS (September 2022).
