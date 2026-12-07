@@ -31,8 +31,9 @@
 ## Libraries
 - [Alloy](https://github.com/alloy-rs/alloy) - High-performance, well-tested Ethereum Rust library with full EVM support.
 - [ethers.js v6](https://github.com/ethers-io/ethers.js) - Complete Ethereum library with providers, signers, contracts, and ENS support.
+- [EVM2](https://github.com/alloy-rs/evm2) - Paradigm's Rust EVM (v1.0.0, December 3, 2026) that replaces revm in Foundry 1.10 and Reth v2.9.0, with a tail-call interpreter up to 2x faster than revm and an optional JIT that is off by default.
 - [Ox](https://github.com/wevm/ox) - Lightweight, modular Ethereum development library focused on low-level primitives.
-- [Revm](https://github.com/bluealloy/revm) - Rust Ethereum Virtual Machine implementation focused on simplicity and performance.
+- [Revm](https://github.com/bluealloy/revm) - Rust Ethereum Virtual Machine implementation focused on simplicity and performance; replaced by EVM2 in Foundry and Reth.
 - [Solady](https://github.com/Vectorized/solady) - Gas-optimized Solidity library with tokens, auth, proxies, and utilities.
 - [viem](https://viem.sh) - Lightweight, modular TypeScript Ethereum library with native BigInt and type inference.
 - [wagmi](https://wagmi.sh) - React hooks for Ethereum built on viem, with wallet connectors and chain management.
@@ -93,7 +94,7 @@
 - [ERC-4337](https://ercs.ethereum.org/ERCS/erc-4337) - Account abstraction standard enabling smart contract wallets.
 - [Forkcast](https://forkcast.org) - Tool for tracking and analyzing Ethereum network upgrades.
 - [Fusaka/PeerDAS](https://ethereum.org/roadmap/fusaka/) - Peer data availability sampling ([EIP-7594](https://eips.ethereum.org/EIPS/eip-7594)) for L2 scaling (December 2025).
-- [Glamsterdam](https://ethereum.org/roadmap/glamsterdam/) - ePBS ([EIP-7732](https://eips.ethereum.org/EIPS/eip-7732)) and block-level access lists ([EIP-7928](https://eips.ethereum.org/EIPS/eip-7928)); live on Sepolia since October 6, 2026; after the ChainSecurity and Dedaub impact assessments, core devs on ACDC #192 (November 26, 2026) kept the spec unchanged and [scheduled Hoodi](https://github.com/eth-clients/hoodi/pull/35) for December 15, 2026 at 19:12 UTC (epoch 143616); no mainnet date set.
+- [Glamsterdam](https://ethereum.org/roadmap/glamsterdam/) - ePBS ([EIP-7732](https://eips.ethereum.org/EIPS/eip-7732)) and block-level access lists ([EIP-7928](https://eips.ethereum.org/EIPS/eip-7928)); live on Sepolia since October 6, 2026; after the ChainSecurity and Dedaub impact assessments, core devs on ACDC #192 (November 26, 2026) kept the spec unchanged and [scheduled Hoodi](https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule) ([eth-clients/hoodi#35](https://github.com/eth-clients/hoodi/pull/35)) for December 15, 2026 at 19:12 UTC (epoch 143616); ACDE #250 (December 3, 2026) penciled in a January 26, 2027 mainnet target pending a clean Hoodi fork, not yet confirmed.
 - [Pectra/EIP-7702](https://ethereum.org/roadmap/pectra/) - EOA account code delegation ([EIP-7702](https://eips.ethereum.org/EIPS/eip-7702)) (May 2025).
 - [Shapella](https://blog.ethereum.org/2023/03/28/shapella-mainnet-announcement) - Staking withdrawals enabled (April 2023).
 - [The Merge](https://ethereum.org/roadmap/merge/) - Transition from PoW to PoS (September 2022).
