@@ -31,9 +31,9 @@
 ## Libraries
 - [Alloy](https://github.com/alloy-rs/alloy) - High-performance, well-tested Ethereum Rust library with full EVM support.
 - [ethers.js v6](https://github.com/ethers-io/ethers.js) - Complete Ethereum library with providers, signers, contracts, and ENS support.
+- [EVM2](https://github.com/alloy-rs/evm2) - Paradigm's Rust EVM (v1.0.0, December 3, 2026) that replaces revm in Foundry 1.10 and Reth v2.9.0, with a tail-call interpreter up to 2x faster than revm and an optional JIT that is off by default.
 - [Ox](https://github.com/wevm/ox) - Lightweight, modular Ethereum development library focused on low-level primitives.
 - [Revm](https://github.com/bluealloy/revm) - Rust Ethereum Virtual Machine implementation focused on simplicity and performance; replaced by EVM2 in Foundry and Reth.
-- [EVM2](https://github.com/alloy-rs/evm2) - Paradigm's Rust EVM (v1.0.0, December 3, 2026) that replaces revm in Foundry 1.10 and Reth v2.9.0, with a tail-call interpreter up to 2x faster than revm and an optional JIT that is off by default.
 - [Solady](https://github.com/Vectorized/solady) - Gas-optimized Solidity library with tokens, auth, proxies, and utilities.
 - [viem](https://viem.sh) - Lightweight, modular TypeScript Ethereum library with native BigInt and type inference.
 - [wagmi](https://wagmi.sh) - React hooks for Ethereum built on viem, with wallet connectors and chain management.
