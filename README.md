@@ -87,7 +87,7 @@
 - [ethereum-package](https://github.com/ethpandaops/ethereum-package) - Kurtosis package for spinning up local Ethereum testnets.
 - [execution-specs](https://github.com/ethereum/execution-specs) - Python execution specs and test framework for Ethereum.
 - [Hardhat Amsterdam Support](https://hardhat.org/docs/reference/amsterdam-support) - Hardhat 3 guide to opting simulated networks into the experimental Amsterdam (Glamsterdam) hardfork to test contracts against EIP-7928, EIP-8037, and EIP-8038 gas changes, with state-gas dimensions in traces.
-- [Wake](https://github.com/Ackee-Blockchain/wake) - Python framework for Solidity testing, fuzzing, and static analysis; Wake 5 (November 2026) embeds revm in-process and adds an MCP server so coding agents can write fuzz harnesses.
+- [Wake](https://github.com/ack3-ai/wake) - Python framework for Solidity testing, fuzzing, and static analysis; Wake 5 (November 2026) embeds revm in-process and adds an MCP server so coding agents can write fuzz harnesses.
 
 ## Network Upgrades & EIPs
 - [Dencun/EIP-4844](https://blog.ethereum.org/2024/02/27/dencun-mainnet-announcement) - Blob transactions ([EIP-4844](https://eips.ethereum.org/EIPS/eip-4844)) for reduced L2 data costs (March 2024).
