@@ -24,7 +24,7 @@
 ## Frameworks
 - [Ape](https://github.com/ApeWorX/ape) - Python framework for compiling, testing, deploying, and interacting with smart contracts.
 - [Foundry](https://github.com/foundry-rs/foundry) - Rust-based toolkit (Forge/Cast/Anvil/Chisel) for building, testing, fuzzing, and deploying Solidity contracts.
-- [Hardhat](https://github.com/NomicFoundation/hardhat) - Ethereum development environment with TypeScript tests, native Solidity tests, multichain simulation, and built-in coverage.
+- [Hardhat](https://github.com/NomicFoundation/hardhat) - Ethereum development environment with TypeScript tests, native Solidity tests, multichain simulation, and built-in coverage; Hardhat 2 reaches [end of life](https://v2.hardhat.org/hardhat-runner/docs/reference/hardhat-2-end-of-life) at the earlier of Hegotá mainnet activation or June 1, 2027, and will not support Hegotá.
 - [OpenZeppelin](https://github.com/OpenZeppelin/openzeppelin-contracts) - Library of secure smart contracts for Ethereum and other EVM chains.
 - [Scaffold-ETH 2](https://github.com/scaffold-eth/scaffold-eth-2) - Open-source toolkit for building decentralized applications on Ethereum.
 
@@ -69,6 +69,7 @@
 
 ## Security
 - [Aderyn](https://github.com/Cyfrin/aderyn) - Rust-based Solidity static analyzer for identifying vulnerabilities.
+- [BN254 Security Warning](https://blog.ethereum.org/2026/12/06/bn254-security-warning) - Ethereum Foundation advisory (December 6, 2026) that the BN254 curve behind Tornado Cash and many SNARK verifiers should be treated as insecure even against classical attackers; Ethereum L1 is unaffected, but rollups, bridges, and apps verifying BN254 proofs should re-examine defence in depth.
 - [Building Secure Contracts](https://github.com/crytic/building-secure-contracts) - Guidelines and training material for writing secure smart contracts.
 - [Certora Prover](https://github.com/Certora/CertoraProver) - Formal verification tool for smart contracts.
 - [ChainSecurity EIP-8037/EIP-8038 Impact Assessment](https://www.chainsecurity.com/security-audit/eip-8037-eip-8038-impact-assessment/) - Public version of ChainSecurity's EF-commissioned review of how Glamsterdam's state-gas repricing affects mainnet systems (November 18, 2026): 200 findings, mostly fixed gas budgets that become insufficient, 24 needing contract upgrades or migration.
@@ -92,10 +93,11 @@
 
 ## Network Upgrades & EIPs
 - [Dencun/EIP-4844](https://blog.ethereum.org/2024/02/27/dencun-mainnet-announcement) - Blob transactions ([EIP-4844](https://eips.ethereum.org/EIPS/eip-4844)) for reduced L2 data costs (March 2024).
+- [EIP-8560](https://eips.ethereum.org/EIPS/eip-8560) - Consensus-layer soft fork that temporarily disables attester slashings to remove the risk of a forged BLS aggregate slashing up to 131,072 validators; activates on mainnet at epoch 501248 (January 7, 2027, 06:27:35 UTC) and ends at Izar, so every node operator must upgrade the consensus client first.
 - [ERC-4337](https://ercs.ethereum.org/ERCS/erc-4337) - Account abstraction standard enabling smart contract wallets.
 - [Forkcast](https://forkcast.org) - Tool for tracking and analyzing Ethereum network upgrades.
 - [Fusaka/PeerDAS](https://ethereum.org/roadmap/fusaka/) - Peer data availability sampling ([EIP-7594](https://eips.ethereum.org/EIPS/eip-7594)) for L2 scaling (December 2025).
-- [Glamsterdam](https://ethereum.org/roadmap/glamsterdam/) - ePBS ([EIP-7732](https://eips.ethereum.org/EIPS/eip-7732)) and block-level access lists ([EIP-7928](https://eips.ethereum.org/EIPS/eip-7928)); live on Sepolia (October 6, 2026) and Hoodi (December 15, 2026, epoch 143616); [ACDE #251](https://github.com/ethereum/pm/issues/2336) (December 17, 2026) confirmed mainnet for January 26, 2027, scheduled in [eth-clients/mainnet#20](https://github.com/eth-clients/mainnet/pull/20) at epoch 505,600 (14:40:23 UTC) with a 200M gas limit.
+- [Glamsterdam](https://ethereum.org/roadmap/glamsterdam/) - ePBS ([EIP-7732](https://eips.ethereum.org/EIPS/eip-7732)) and block-level access lists ([EIP-7928](https://eips.ethereum.org/EIPS/eip-7928)); live on Sepolia (October 6, 2026) and Hoodi (December 15, 2026, epoch 143616); [ACDE #251](https://github.com/ethereum/pm/issues/2336) (December 17, 2026) confirmed mainnet for January 26, 2027, scheduled in [eth-clients/mainnet#20](https://github.com/eth-clients/mainnet/pull/20) at epoch 505,600 (14:40:23 UTC) with a 200M gas limit; mainnet-ready releases include [Geth v1.17.12](https://github.com/ethereum/go-ethereum/releases/tag/v1.17.12) (December 23, 2026) and [Lighthouse v9.0.0](https://github.com/sigp/lighthouse/releases/tag/v9.0.0) (December 25, 2026).
 - [Hegotá](https://ethereum.org/roadmap/hegota/) - Post-quantum upgrade following Glamsterdam: frame transactions ([EIP-8141](https://eips.ethereum.org/EIPS/eip-8141)), PQ key registry ([EIP-8483](https://eips.ethereum.org/EIPS/eip-8483)), and—scheduled at [ACDE #251](https://pq.ethereum.org/briefs/acde251/) (December 17, 2026)—account-migration EIPs ([EIP-7851](https://eips.ethereum.org/EIPS/eip-7851), [EIP-8151](https://eips.ethereum.org/EIPS/eip-8151)) targeting a December 29 spec freeze (no mainnet date confirmed yet).
 - [Pectra/EIP-7702](https://ethereum.org/roadmap/pectra/) - EOA account code delegation ([EIP-7702](https://eips.ethereum.org/EIPS/eip-7702)) (May 2025).
 - [Shapella](https://blog.ethereum.org/2023/03/28/shapella-mainnet-announcement) - Staking withdrawals enabled (April 2023).
